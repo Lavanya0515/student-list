@@ -1,23 +1,31 @@
-import logo from './logo.svg';
-import './App.css';
-
 function App() {
+  const students = [
+    { id: 101, name: "Lavanya" },
+    { id: 102, name: "Jagadeesh" },
+    { id: 103, name: "Suresh" },
+    { id: 104, name: "Ganesh" },
+    { id: 105, name: "Rakesh" },
+  ];
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
+    <div style={{ textAlign: "center", marginTop: "40px" }}>
+      <h1>Student Records</h1>
+      {students.map((student) => (
+        <div
+          key={student.id}
+          style={{
+            margin: "8px auto",
+            padding: "10px",
+            width: "250px",
+            border: "1px solid #333",
+            borderRadius: "6px",
+            backgroundColor: "#f9f9f9",
+          }}
         >
-          Learn React
-        </a>
-      </header>
+          <strong>ID:</strong> {student.id} <br />
+          <strong>Name:</strong> {student.name}
+        </div>
+      ))}
     </div>
   );
 }
