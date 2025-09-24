@@ -63,8 +63,11 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/a
 
 ### Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+This section has moved here: [https<img width="1460" height="779" alt="image" src="https://github.com/user-attachments/assets/0c29e396-4e62-4d96-b449-81d4035ab2bd" />
+://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+<img width="1460" height="779" alt="image" src="https://github.com/user-attachments/assets/e99b0adf-36e7-48de-b270-da88766df67a" />
+
